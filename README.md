@@ -1,4 +1,9 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Egor%20Ryzhov&fontSize=50&fontAlignY=35&desc=Machine%20Learning%20%7C%20Applied%20Mathematics&descAlignY=60)
+
+
 # Hi, I'm Egor 👋
+
+
 
 Applied Mathematics and Computer Science student at MAI.
 Interested in Machine Learning, Data Science and Applied Research.
