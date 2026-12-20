@@ -43,7 +43,7 @@ using real-world Dota 2 match data.
 
 **Status:** In progress
 
-### Tonight Lite
+### Tonight 
 
 Team project focused on discovering local activities,
 organizing events and connecting users with shared interests.
