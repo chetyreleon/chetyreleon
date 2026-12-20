@@ -15,6 +15,11 @@ Interested in Machine Learning, Data Science and Applied Research.
 - 📐 Interested in mathematics and statistical modeling
 - 🌱 Currently developing my ML engineering skills
 
+## Languages
+
+![Russian](https://img.shields.io/badge/Russian-Native-2EA44F?style=for-the-badge)
+![English](https://img.shields.io/badge/English-B1_Intermediate-007ACC?style=for-the-badge)
+
 ## Tech Stack
 
 ### Languages
